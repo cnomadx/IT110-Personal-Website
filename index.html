@@ -33,7 +33,7 @@
           <a class="button" href="#projects">View my projects</a>
           <a class="button button-outline" href="#contact">Get in touch</a>
         </div>
-        <img class="profile-photo" src="images/Profile.jpg" alt="Profile photo">
+        <img id="profile-photo" class="profile-photo" src="images/Profile.jpg" alt="Profile photo">
       </div>
     </section>
 
@@ -75,7 +75,11 @@
               <a href="https://github.com/cnomadx/drowsiness-detector" target="_blank" rel="noopener noreferrer">
                 Drowsiness Detector</a>
             </h3>
-            <img class="project-image" src="images/Project1.jpg" alt="Drowsiness Detector project">
+
+            <button class="image-button" type="button" id="open-project-image">
+            <img class="project-image" src="images/DrowsinessDetector.jpg" alt="Drowsiness Detector project">
+            </button>
+            
             <p>A project that uses computer vision to detect drowsiness in drivers and alert them.</p>
             <p></p>
             <p class="project-tools">Python</p>
@@ -97,7 +101,7 @@
       <div class="container">
         <p class="label">MY TOOLKIT</p>
         <h2>Skills</h2>
-        <p>These are some of the skills I'm developing through practice and coursework.</p>
+        <p>These are the skills I’ve developed through my coursework and hands-on practice.<br>I continue to improve them as I learn and work on new projects.</p>
         <h3>Languages</h3>
         <ul class="skill-list">
           <li>HTML</li>
@@ -121,7 +125,7 @@
         <h2>Let's connect</h2>
         <p>Have a question or an idea? I'd love to hear from you.</p>
         <p><strong>Email:</strong> <a class="contact-link" href="mailto:ergause26@gmail.com">ergause26@gmail.com</a></p>
-        <!-- Replace the example number in both the href and text with your own. -->
+      
         <p><strong>Phone:</strong> <a class="contact-link" href="tel:+639126617630">+639126617630</a></p>
         <a class="button button-light" href="#home">Back to top</a>
       </div>
@@ -134,5 +138,11 @@
       <p>&copy; 2026 Eddie Rufo II</p>
     </div>
   </footer>
+
+  <dialog id="image-dialog">
+  <button id="close-image" type="button">Close</button>
+  <img src="images/DrowsinessDetector.jpg" alt="Drowsiness Detector project, enlarged">
+
+</dialog>
 </body>
 </html>
