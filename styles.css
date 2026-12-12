@@ -45,6 +45,7 @@ header {
 }
 
 .header-content {
+  position: relative;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -71,6 +72,26 @@ nav a {
 
 nav a:hover {
   color: #769943;
+}
+
+.theme-toggle {
+  padding: 8px 12px;
+  border: 1px solid #273d31;
+  border-radius: 4px;
+  background: transparent;
+  color: #273d31;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: #dfe8d6;
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid #769943;
+  outline-offset: 4px;
 }
 
 /* Sections */
@@ -302,6 +323,60 @@ footer {
   color: #d6ef8d;
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+/* Dark mode colors */
+body.dark-mode {
+  background: #18221c;
+  color: #eef4e9;
+}
+
+.dark-mode header {
+  background: #1e3027;
+  border-color: #455c4b;
+}
+
+.dark-mode .hero,
+.dark-mode .section-alt {
+  background: #23362a;
+}
+
+.dark-mode .project-card,
+.dark-mode .skill-list li {
+  background: #304537;
+  border-color: #536a57;
+}
+
+.dark-mode .logo,
+.dark-mode .label,
+.dark-mode .hero h1 span,
+.dark-mode .project-card h3 a,
+.dark-mode .project-tools {
+  color: #c4e68b;
+}
+
+.dark-mode nav a:hover,
+.dark-mode .project-card h3 a:hover {
+  color: white;
+}
+
+.dark-mode .theme-toggle,
+.dark-mode .button-outline {
+  border-color: #c4e68b;
+  color: #eef4e9;
+}
+
+.dark-mode .theme-toggle:hover,
+.dark-mode .button-outline:hover {
+  background: #405c48;
+}
+
+@media (max-width: 700px) {
+  .theme-toggle {
+    position: absolute;
+    top: 16px;
+    right: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
